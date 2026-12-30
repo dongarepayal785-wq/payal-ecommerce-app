@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payal Store - Mini E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Payal Store</h1>
+        <p>Your favourite products at great prices!</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Product Catalogue -->
+        <section class="products-section">
+
+            <h2>Our Products</h2>
+
+            <p id="shop-status" role="status">
+                Explore our products and add your favourites to the cart.
+            </p>
+
+            <div id="products" class="products-grid">
+                <!-- Products will be displayed using JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- Shopping Cart -->
+        <section class="cart-section">
+
+            <h2>Shopping Cart</h2>
+
+            <p>
+                Items in cart:
+                <strong id="cart-count">0</strong>
+            </p>
+
+            <p id="empty-cart">
+                Your cart is currently empty.
+            </p>
+
+            <div class="cart-table-container">
+
+                <table id="cart-table">
+
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th>Remove</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cart-items">
+                        <!-- Cart items will appear here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+
+                <p>
+                    Subtotal:
+                    <strong id="cart-subtotal">₹0</strong>
+                </p>
+
+                <p>
+                    Delivery Fee:
+                    <strong id="delivery-fee">₹0</strong>
+                </p>
+
+                <h3>
+                    Grand Total:
+                    <strong id="grand-total">₹0</strong>
+                </h3>
+
+                <button type="button" id="checkout-button" disabled>
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Checkout Preview -->
+        <dialog id="checkout-dialog">
+
+            <h2>Order Summary</h2>
+
+            <div id="checkout-summary"></div>
+
+            <p>
+                This is a demonstration checkout.
+                No real payment will be taken.
+            </p>
+
+            <button type="button" id="close-checkout">
+                Close
+            </button>
+
+        </dialog>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Payal Store. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
